@@ -9,16 +9,22 @@ const content = {
   en: {
     tag: 'Blog',
     title: 'Blog',
-    subtitle: "We're working on our first articles.",
-    body: "We'll publish articles here once they're complete and reviewed — on topics like how electronic passports work, designing Arabic-first digital onboarding, and integrating identity verification through APIs and webhooks. Nothing is published yet, so there's nothing to show you but this note.",
+    subtitle: 'Insights on digital identity and building trust in Syria.',
+    body: 'Explore Wathiq perspectives on identity verification, digital transformation and secure online services.',
     cta: 'Contact Our Team',
+    articleTitle: 'Building Digital Trust: The Future of Identity Verification in Syria',
+    articleSummary: 'Why secure, accessible identity verification will be foundational to Syria’s digital economy.',
+    readMore: 'Read article',
   },
   ar: {
     tag: 'المدونة',
     title: 'المدونة',
-    subtitle: 'نعمل حالياً على أولى مقالاتنا.',
-    body: 'سننشر المقالات هنا بمجرد اكتمالها ومراجعتها — حول مواضيع مثل كيفية عمل جوازات السفر الإلكترونية، وتصميم تجربة إعداد رقمية عربية أولاً، والتكامل مع التحقق من الهوية عبر API وWebhooks. لا يوجد شيء منشور بعد، لذا ليس لدينا ما نعرضه لك سوى هذه الملاحظة.',
+    subtitle: 'رؤى حول الهوية الرقمية وبناء الثقة في سوريا.',
+    body: 'اطّلع على رؤى واثق حول التحقق من الهوية والتحول الرقمي والخدمات الآمنة عبر الإنترنت.',
     cta: 'تواصل مع فريقنا',
+    articleTitle: 'بناء الثقة الرقمية: مستقبل التحقق من الهوية في سوريا',
+    articleSummary: 'لماذا سيكون التحقق الآمن والمتاح من الهوية أساسياً للاقتصاد الرقمي في سوريا.',
+    readMore: 'اقرأ المقال',
   },
 };
 
@@ -33,14 +39,26 @@ export default function BlogPage() {
       <section className="py-14 sm:py-20 bg-white relative overflow-hidden">
         <TechBackground variant="light" />
         <div className="container-wide relative z-10">
-          <AnimatedSection className="max-w-2xl mx-auto text-center">
-            <p className="text-slate-600 text-lg leading-relaxed mb-8">{c.body}</p>
-            <a href={href('/contact')} className="btn-primary px-8 py-3.5 shadow-glow inline-flex">
-              {c.cta}
-              <svg className="w-4 h-4 rtl:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-              </svg>
-            </a>
+          <AnimatedSection className="max-w-3xl mx-auto">
+            <p className="text-slate-600 text-lg leading-relaxed mb-10 text-center">{c.body}</p>
+            <article className="rounded-2xl border border-slate-200 bg-white p-7 sm:p-9 shadow-sm">
+              <p className="text-sm font-semibold text-brand-primary mb-3">{c.tag}</p>
+              <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 leading-tight mb-4">{c.articleTitle}</h2>
+              <p className="text-slate-600 leading-relaxed mb-6">{c.articleSummary}</p>
+              <a href={href('/blog/building-digital-trust-syria')} className="btn-primary px-6 py-3 inline-flex">{c.readMore}</a>
+            </article>
+            <article className="rounded-2xl border border-slate-200 bg-white p-7 sm:p-9 shadow-sm mt-5">
+              <p className="text-sm font-semibold text-brand-primary mb-3">{c.tag}</p>
+              <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 leading-tight mb-4">{isRTL ? 'من الأوراق إلى الإعداد الرقمي: عصر جديد للمصارف السورية' : 'From Paperwork to Digital Onboarding: A New Era for Syrian Banking'}</h2>
+              <p className="text-slate-600 leading-relaxed mb-6">{isRTL ? 'كيف يمكن للإعداد الرقمي أن يساعد المؤسسات المالية السورية على تحسين تجربة العملاء وتحديث عمليات التحقق.' : 'How digital onboarding can help Syrian financial institutions improve customer experience and modernise verification workflows.'}</p>
+              <a href={href('/blog/digital-onboarding-syrian-banking')} className="btn-primary px-6 py-3 inline-flex">{c.readMore}</a>
+            </article>
+            <article className="rounded-2xl border border-slate-200 bg-white p-7 sm:p-9 shadow-sm mt-5">
+              <p className="text-sm font-semibold text-brand-primary mb-3">{c.tag}</p>
+              <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 leading-tight mb-4">{isRTL ? 'ثقة بلا حدود: ربط سوريا بالاقتصاد الرقمي العالمي' : 'Trust Without Borders: Connecting Syria to the Global Digital Economy'}</h2>
+              <p className="text-slate-600 leading-relaxed mb-6">{isRTL ? 'كيف يمكن للهوية الرقمية أن تدعم مشاركة سوريا في الاقتصاد الرقمي العالمي.' : 'How digital identity can support Syria’s participation in the global digital economy.'}</p>
+              <a href={href('/blog/trust-without-borders')} className="btn-primary px-6 py-3 inline-flex">{c.readMore}</a>
+            </article>
           </AnimatedSection>
         </div>
       </section>

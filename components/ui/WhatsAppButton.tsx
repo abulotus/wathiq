@@ -4,7 +4,7 @@ import { useLanguage } from '@/contexts/LanguageContext';
 
 export default function WhatsAppButton() {
   const { isRTL } = useLanguage();
-  const phone = '447547044020';
+  const phone = '963996380110';
   const message = isRTL
     ? 'مرحباً، أود معرفة المزيد عن خدمات واثق.'
     : 'Hello, I would like to learn more about Wathiq services.';

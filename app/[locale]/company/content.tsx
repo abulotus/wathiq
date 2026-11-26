@@ -213,6 +213,45 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* ── Group companies ── */}
+      <section className="py-14 sm:py-20 bg-white relative overflow-hidden">
+        <div className="container-wide relative z-10">
+          <AnimatedSection className="text-center mb-12">
+            <p className="text-electric-600 font-semibold text-sm uppercase tracking-widest mb-3">
+              {isRTL ? 'مجموعة ثقة' : 'The Thiqa Group'}
+            </p>
+            <h2 className="heading-lg text-navy-900 mb-4">
+              {isRTL ? 'حلول مترابطة لبناء الثقة الرقمية' : 'Connected companies building digital trust'}
+            </h2>
+            <p className="text-slate-600 max-w-2xl mx-auto leading-relaxed">
+              {isRTL
+                ? 'واثق جزء من مجموعة ثقة إنتليجنس، وهي شركة تقنية مالية بريطانية تطور البنية التحتية الرقمية والبيانات والهوية وإدارة المخاطر.'
+                : 'Wathiq is part of Thiqa Intelligence, a UK-established FinTech company developing digital infrastructure, data intelligence, identity and risk solutions.'}
+            </p>
+          </AnimatedSection>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+            {[
+              { name: 'Thiqa Intelligence', desc: isRTL ? 'الشركة الأم للبنية التحتية المالية والبيانات والهوية.' : 'Parent company for financial infrastructure, data and identity.', href: 'https://www.thiqaintelligence.com', parent: true },
+              { name: 'ThiqaConnect™', desc: isRTL ? 'تبادل بيانات منظم بين المؤسسات المالية والجهات المصرح لها.' : 'Consent-governed data exchange between financial institutions and authorised organisations.', href: 'https://www.thiqaconnect.com' },
+              { name: 'thiqaScore', desc: isRTL ? 'التقييم الائتماني وتحليلات المخاطر للإقراض المسؤول.' : 'Credit scoring and risk analytics for responsible lending.' },
+              { name: 'ThiqaDiligence', desc: isRTL ? 'العناية الواجبة بالعملاء والتحقق والامتثال.' : 'Customer due diligence, verification and compliance.' },
+            ].map((company, i) => (
+              <AnimatedItem key={company.name} index={i}>
+                <div className={`h-full rounded-2xl border p-6 transition-all hover:-translate-y-1 hover:shadow-card-hover ${company.parent ? 'border-electric-200 bg-electric-50/60' : 'border-slate-200 bg-white'}`}>
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className={`w-10 h-10 rounded-xl flex items-center justify-center font-black ${company.parent ? 'bg-electric-500 text-white' : 'bg-slate-100 text-electric-600'}`}>T</div>
+                    <h3 className="font-bold text-navy-900">{company.name}</h3>
+                  </div>
+                  <p className="text-slate-600 text-sm leading-relaxed mb-5">{company.desc}</p>
+                  {company.href && <a href={company.href} target="_blank" rel="noreferrer" className="text-electric-600 text-sm font-semibold hover:text-electric-800">{isRTL ? 'زيارة الموقع' : 'Visit website'} ↗</a>}
+                </div>
+              </AnimatedItem>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* ── CTA ── */}
       <section className="pt-10 sm:pt-14 pb-14 sm:pb-20 lg:pb-28 bg-white">
         <div className="container-wide">

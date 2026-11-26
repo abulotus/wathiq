@@ -49,14 +49,14 @@ export default function BlogPage() {
             </article>
             <article className="rounded-2xl border border-slate-200 bg-white p-7 sm:p-9 shadow-sm mt-5">
               <p className="text-sm font-semibold text-brand-primary mb-3">{c.tag}</p>
-              <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 leading-tight mb-4">{isRTL ? 'من الأوراق إلى الإعداد الرقمي: عصر جديد للمصارف السورية' : 'From Paperwork to Digital Onboarding: A New Era for Syrian Banking'}</h2>
-              <p className="text-slate-600 leading-relaxed mb-6">{isRTL ? 'كيف يمكن للإعداد الرقمي أن يساعد المؤسسات المالية السورية على تحسين تجربة العملاء وتحديث عمليات التحقق.' : 'How digital onboarding can help Syrian financial institutions improve customer experience and modernise verification workflows.'}</p>
+              <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 leading-tight mb-4">From Paperwork to Digital Onboarding: A New Era for Syrian Banking</h2>
+              <p className="text-slate-600 leading-relaxed mb-6">How digital onboarding can help Syrian financial institutions improve customer experience and modernise verification workflows.</p>
               <a href={href('/blog/digital-onboarding-syrian-banking')} className="btn-primary px-6 py-3 inline-flex">{c.readMore}</a>
             </article>
             <article className="rounded-2xl border border-slate-200 bg-white p-7 sm:p-9 shadow-sm mt-5">
               <p className="text-sm font-semibold text-brand-primary mb-3">{c.tag}</p>
-              <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 leading-tight mb-4">{isRTL ? 'ثقة بلا حدود: ربط سوريا بالاقتصاد الرقمي العالمي' : 'Trust Without Borders: Connecting Syria to the Global Digital Economy'}</h2>
-              <p className="text-slate-600 leading-relaxed mb-6">{isRTL ? 'كيف يمكن للهوية الرقمية أن تدعم مشاركة سوريا في الاقتصاد الرقمي العالمي.' : 'How digital identity can support Syria’s participation in the global digital economy.'}</p>
+              <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 leading-tight mb-4">Trust Without Borders: Connecting Syria to the Global Digital Economy</h2>
+              <p className="text-slate-600 leading-relaxed mb-6">How digital identity can support Syria’s participation in the global digital economy.</p>
               <a href={href('/blog/trust-without-borders')} className="btn-primary px-6 py-3 inline-flex">{c.readMore}</a>
             </article>
           </AnimatedSection>

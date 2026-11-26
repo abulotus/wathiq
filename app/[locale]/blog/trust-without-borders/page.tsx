@@ -9,8 +9,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return localizedMetadata({
     locale,
     path: '/blog/trust-without-borders',
-    title: locale === 'ar' ? 'ثقة بلا حدود' : 'Trust Without Borders',
-    description: locale === 'ar' ? 'ربط سوريا بالاقتصاد الرقمي العالمي عبر الهوية الرقمية.' : 'Connecting Syria to the global digital economy through digital identity.',
+    title: 'Trust Without Borders',
+    description: 'Connecting Syria to the global digital economy through digital identity.',
   });
 }
 

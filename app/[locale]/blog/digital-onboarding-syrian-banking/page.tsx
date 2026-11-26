@@ -9,8 +9,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return localizedMetadata({
     locale,
     path: '/blog/digital-onboarding-syrian-banking',
-    title: locale === 'ar' ? 'من الأوراق إلى الإعداد الرقمي للمصارف السورية' : 'From Paperwork to Digital Onboarding',
-    description: locale === 'ar' ? 'كيف يساهم الإعداد الرقمي في تحديث الخدمات المصرفية السورية.' : 'How digital onboarding can support the modernisation of Syrian banking.',
+    title: 'From Paperwork to Digital Onboarding',
+    description: 'How digital onboarding can support the modernisation of Syrian banking.',
   });
 }
 

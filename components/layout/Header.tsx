@@ -47,6 +47,7 @@ const navItems = [
       { path: '/company', en: 'About Us', ar: 'من نحن' },
       { path: '/careers', en: 'Careers', ar: 'وظائف' },
       { path: '/partnerships', en: 'Partnerships', ar: 'الشراكات' },
+      { path: '/blog', en: 'Blog', ar: 'المدونة' },
     ],
   },
 ];
